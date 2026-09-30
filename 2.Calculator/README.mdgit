@@ -1,0 +1,2 @@
+"# frontend-calculator"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/Mitra9573/frontend-calculator.gitgit push -u origin main
+"# frontend-calculator"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/Mitra9573/frontend-calculator.gitgit push -u origin main
